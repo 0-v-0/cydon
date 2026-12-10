@@ -1,7 +1,7 @@
 # Cydon Stylelint Config
 
 ## Usage
-Within your [stylelint config object](https://stylelint.io/user-guide/configuration/#extends) You can extend this configuration. This will serve as a base for your config, then you can make overrides in your own config object:
+Within your [stylelint config object](https://stylelint.io/user-guide/configure/#extends) You can extend this configuration. This will serve as a base for your config, then you can make overrides in your own config object:
 ```json
 {
   "extends": ["@cydon/stylelint-config"],
